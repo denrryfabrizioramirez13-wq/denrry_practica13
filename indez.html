@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Catálogos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>MI CENTRO DE CATÁLOGOS</h1>
+        <p>Encuentra los mejores productos</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#catalogos">Catálogos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+        <h2 id="catalogos">Nuestros Productos</h2>
+
+        <div class="contenedor">
+
+            <div class="producto">
+                <img src="https://placehold.co/300x200?text=Laptop" alt="Laptop">
+                <h3>Laptop Lenovo</h3>
+                <p>Precio: S/ 1,500</p>
+                <button onclick="verProducto('Laptop Lenovo')">
+                    Ver producto
+                </button>
+            </div>
+
+            <div class="producto">
+                <img src="https://placehold.co/300x200?text=Celular" alt="Celular">
+                <h3>Celular Samsung</h3>
+                <p>Precio: S/ 900</p>
+                <button onclick="verProducto('Celular Samsung')">
+                    Ver producto
+                </button>
+            </div>
+
+            <div class="producto">
+                <img src="https://placehold.co/300x200?text=Auriculares" alt="Audífonos">
+                <h3>Audífonos Bluetooth</h3>
+                <p>Precio: S/ 80</p>
+                <button onclick="verProducto('Audífonos Bluetooth')">
+                    Ver producto
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="contacto">
+        <p>© 2026 - Mi Centro de Catálogos</p>
+        <p>Todos los derechos reservados</p>
+    </footer>
+
+    <script src="funciones.js"></script>
+
+</body>
+</html>
